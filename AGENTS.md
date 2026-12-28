@@ -18,7 +18,7 @@ Use Plain Language in introductory, expository, friendly, and other sensible com
 
 - Before handing work back, run `nub run typecheck`, `nub run lint`, `nub run format`, and `nub run test` from the repo root.
 - `nub run typecheck` is the typecheck gate. It runs `tsrs` `7.1.0-beta.tsrs7` with `--noEmit` on the root project, each workspace package, and the end-to-end project. CI and the pre-push hook run this script.
-- `nub run effect:diagnostics` does not gate CI or the pre-push hook. It runs `effect-tsgo tsc --noEmit` from `@effect/tsgo` `0.79.0` on those same projects and reports Effect diagnostics. Record its output. A failure in this script does not fail the typecheck gate.
+- `nub run effect:diagnostics` does not gate CI or the pre-push hook. It runs `effect-tsgo tsc --noEmit` from `@effect/tsgo` `0.80.0` on those same projects and reports Effect diagnostics. Record its output. A failure in this script does not fail the typecheck gate.
 - Treat the task as incomplete until typecheck, lint, format, and test pass, unless you explicitly report why a command could not be run or why a failure is unrelated to your changes.
 - During iteration, scoped or package-local checks are fine for speed, but the final handoff should still include the repo-root validation commands above.
 - The root scripts use the same names in every SolZero repository: `dev`, `build`, `typecheck`, `lint`, `lint:fix`, `format`, `format:fix`, `test`, and `test:e2e:*`.
