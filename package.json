@@ -108,7 +108,7 @@
   "devEngines": {
     "packageManager": {
       "name": "nub",
-      "version": "0.11.5",
+      "version": "0.11.9",
       "onFail": "warn"
     },
     "runtime": {
@@ -119,7 +119,7 @@
   "engines": {
     "node": ">=24.15.0 <25"
   },
-  "packageManager": "nub@0.11.5",
+  "packageManager": "nub@0.11.9",
   "allowScripts": {
     "esbuild": true,
     "workerd": true

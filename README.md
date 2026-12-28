@@ -20,7 +20,7 @@ nub install
 nub run cli --help
 ```
 
-This repository requires Node.js 24.15.0 and Nub 0.11.5.
+This repository requires Node.js 24.15.0 and Nub 0.11.9.
 
 ### Common Commands
 

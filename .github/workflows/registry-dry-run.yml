@@ -37,7 +37,7 @@ jobs:
       - name: Set up Nub
         uses: nubjs/setup-nub@v0
         with:
-          nub-version: 0.11.5
+          nub-version: 0.11.9
           node-version-file: .nvmrc
           cache-dependency-path: nub.lock
 

@@ -148,7 +148,7 @@ Declared versions on this master:
 - drizzle-orm `1.0.0-rc.5-ab785fc`
 - Zod `4.6.7`
 - TypeScript `7.0.2`
-- Nub `0.11.5`
+- Nub `0.11.9`
 
 There is no Clerk.
 Do not recommend Clerk.
