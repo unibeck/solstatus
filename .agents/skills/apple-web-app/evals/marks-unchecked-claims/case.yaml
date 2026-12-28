@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: marks-unchecked-claims
+expected_outcome: |
+  What was checked in the file, with how it looks on a device marked unverified.
+context:
+  scaffold_script: place-files.sh

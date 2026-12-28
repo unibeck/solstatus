@@ -5,7 +5,7 @@ metadata:
   source: hand-maintained by Joe Bell; derived from a production home-screen web app plus credited external sources
   reviewed: "2026-09-04 against iOS 26.x, macOS 26 / Safari 26"
   upstream: "https://github.com/joe-bell/skills/tree/main/skills/apple-web-app"
-  version: "2026-10-15.1"
+  version: "2026-12-28.1"
 ---
 
 # Websites and web apps on Apple devices
@@ -85,3 +85,7 @@ independent checks and mark the remaining claims **Unverified**. State what was
 checked, what failed, and the specific remaining device check. Do not expand a
 focused fix into a full device matrix. Stop after the relevant checks pass
 unless a failure or new change warrants more verification.
+
+Before replying, check that every claim about how something looks or behaves on a
+device, if it wasn't seen on a real one, is marked **Unverified**, using that
+word, with the device check it still needs.

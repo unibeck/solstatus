@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: gradient-reaches-the-bars
+expected_outcome: |
+  Full-width fixed strips at the top and bottom edges, each with its own background colour, above the gradient.
