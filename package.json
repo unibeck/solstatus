@@ -76,7 +76,7 @@
     "@e2e-dev/decision": "0.3.4",
     "@e2e-dev/github": "0.4.7",
     "@e2e-dev/web": "0.17.2",
-    "@effect/tsgo": "0.79.0",
+    "@effect/tsgo": "0.80.0",
     "@mpsuesser/oxlint-plugin-effect": "0.6.0",
     "@oxlint/plugins": "1.98.0",
     "@types/node": "^24.12.4",
