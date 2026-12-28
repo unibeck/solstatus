@@ -19,7 +19,7 @@ are private.
 
 ## Development setup
 
-This repository requires Node.js 24.15.0 and Nub 0.11.5. `.node-version`,
+This repository requires Node.js 24.15.0 and Nub 0.11.9. `.node-version`,
 `.nvmrc`, and `packageManager` are the source of truth. Install Nub, then
 install dependencies from the repository root:
 
