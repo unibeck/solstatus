@@ -83,7 +83,7 @@
     "ai": "7.1.5",
     "e2e": "0.26.1",
     "lefthook": "^2.3.3",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "oxlint-plugin-solzero": "^0.1.0",
     "tegami": "1.7.0",
