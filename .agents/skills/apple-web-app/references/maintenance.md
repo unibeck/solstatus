@@ -41,7 +41,7 @@
 1. Read the affected section, its reference, the relevant work queue and
    `sources.md`; then amend them in place.
 2. Run the validation commands from the repository's AGENTS.md
-   (`npx prettier@3 --check .` and `npx skill-check@1.2.0 check ./skills --no-security-scan --strict`,
+   (`npx prettier@3.10.3 --check .` and `npx skill-check@1.2.0 check ./skills --no-security-scan --strict`,
    or the host repo's equivalents) and `wc -l -w` on `SKILL.md`.
 3. Bump `metadata.version` for the delivered content change. Run
    `node --test tests/apple-web-app-snippets.test.mjs` when snippets change
@@ -75,7 +75,25 @@ re-read [ios-26-notes.md](ios-26-notes.md) and the macOS timeline. The iOS
 status-bar bug (WebKit 301994) has regressed twice, so a "fixed" result remains
 provisional.
 
-## 6. Don't
+## 6. Behaviour tests
+
+`evals/` holds a few realistic requests, with checks on the reply. Run them after
+changing the description, the advice on Safari's bars, or the verification rule.
+From the repository root:
+
+```sh
+node scripts/evals.mjs apple-web-app
+```
+
+- Every case has to pass every run in Claude and Codex; the repository's
+  AGENTS.md has the rules. The script runs the cases' files as you, so read them
+  first.
+- The cases check advice, not how a page looks. They don't replace a device test.
+- With a copy of this skill alone, run the cases in Claude Code with
+  `claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish` from its
+  folder.
+
+## 7. Don't
 
 - Add unsourced claims, version-sniffing advice, project paths or framework
   code.

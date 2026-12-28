@@ -4,7 +4,7 @@ Format: **Author — Title (date) — URL** — what this skill took from it.
 
 ## Production experience
 
-- **Joe Bell — a production home-screen web app (2025, private)** — the
+- **Joe Bell — a production home-screen web app (2025)** — the
   splash-set architecture (one
   device table driving both the image set and the `<link>` list, deduplicated by
   `width × height @ dpr`, cache-busted by query), the safe-area CSS variable
@@ -64,7 +64,7 @@ Format: **Author — Title (date) — URL** — what this skill took from it.
   `A: tall normal-flow gradient, scroll-driven <body> colour → worse than in the Simulator, cause not identified`;
   `A: fade below each strip (design preference) → linear 96px read best against in-out-quad 54/72/96px, in-out-cubic 96px, out-cubic 54px`.
   The scroll-changing edge-colour recipe was built with Josh Puckett, from his edge-strip technique.
-- **Joe Bell — a production Tailwind v4 app (2025, private)** — the Tailwind
+- **Joe Bell — a production Tailwind v4 app (2025)** — the Tailwind
   v4 reference's spellings come from the same production app.
 - **Tailwind CSS — v4 documentation (`@utility`, `@custom-variant`, `--value()`)** —
   https://tailwindcss.com/docs — syntax for the Tailwind v4 reference, and the

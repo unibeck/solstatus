@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: loads-for-a-home-screen-gap
+expected_outcome: |
+  Opens the skill without being told to.
