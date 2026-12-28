@@ -80,7 +80,7 @@
     "@mpsuesser/oxlint-plugin-effect": "0.6.0",
     "@oxlint/plugins": "1.99.0",
     "@types/node": "^24.12.4",
-    "ai": "7.1.5",
+    "ai": "7.1.21",
     "e2e": "0.26.1",
     "lefthook": "^2.3.3",
     "oxfmt": "0.84.0",
