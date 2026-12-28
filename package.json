@@ -61,48 +61,48 @@
     "typecheck:e2e": "tsrs --pretty false --noEmit --incremental false -p tests/tsconfig.json"
   },
   "dependencies": {
-    "@effect/platform-node": "4.2.1",
+    "@effect/platform-node": "4.2.2",
     "@solstatus/infra": "workspace:*",
     "alchemy": "2.0.0-beta.88",
-    "dotenv": "18.0.9",
-    "effect": "4.2.1"
+    "dotenv": "18.0.10",
+    "effect": "4.2.2"
   },
   "devDependencies": {
-    "@ai-sdk/anthropic": "4.0.120",
-    "@ai-sdk/openai": "4.0.134",
-    "@ai-sdk/typesafe-ai": "3.0.51",
-    "@cloudflare/workers-types": "^5.20261022.1",
+    "@ai-sdk/anthropic": "4.0.128",
+    "@ai-sdk/openai": "4.0.144",
+    "@ai-sdk/typesafe-ai": "3.0.59",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@e2e-dev/core": "0.26.1",
     "@e2e-dev/decision": "0.3.4",
     "@e2e-dev/github": "0.4.7",
     "@e2e-dev/web": "0.17.2",
-    "@effect/tsgo": "0.79.0",
+    "@effect/tsgo": "0.80.0",
     "@mpsuesser/oxlint-plugin-effect": "0.6.0",
     "@oxlint/plugins": "1.98.0",
-    "@types/node": "^24.12.4",
-    "ai": "7.1.5",
+    "@types/node": "24.19.5",
+    "ai": "7.1.20",
     "e2e": "0.26.1",
-    "lefthook": "^2.3.3",
+    "lefthook": "2.3.3",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "oxlint-plugin-solzero": "^0.1.0",
-    "tegami": "1.6.0",
-    "tsrs": "7.1.0-beta.tsrs7",
-    "typescript": "7.0.2",
-    "wrangler": "^4.22.0"
+    "oxlint-plugin-solzero": "0.1.0",
+    "tegami": "1.6.1",
+    "tsrs": "7.1.0",
+    "typescript": "7.1.2",
+    "wrangler": "4.177.0"
   },
   "overrides": {
     "@alchemy.run/cloudflare": "2.0.0-beta.88",
-    "@effect/platform-node": "4.2.1",
-    "@effect/platform-node-shared": "4.2.1",
-    "@effect/sql-d1": "4.2.1",
+    "@effect/platform-node": "4.2.2",
+    "@effect/platform-node-shared": "4.2.2",
+    "@effect/sql-d1": "4.2.2",
     "@libsql/client": "0.18.0",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "alchemy": "2.0.0-beta.88",
     "drizzle-kit": "1.0.0-rc.5-ab785fc",
     "drizzle-orm": "1.0.0-rc.5-ab785fc",
-    "effect": "4.2.1",
+    "effect": "4.2.2",
     "zod": "4.6.7"
   },
   "devEngines": {
@@ -113,11 +113,11 @@
     },
     "runtime": {
       "name": "node",
-      "version": "24.15.0"
+      "version": "24.24.0"
     }
   },
   "engines": {
-    "node": ">=24.15.0 <25"
+    "node": "v24.24.0"
   },
   "packageManager": "nub@0.11.5",
   "allowScripts": {
