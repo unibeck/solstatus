@@ -41,15 +41,15 @@
     "@alchemy.run/cloudflare": "2.0.0-beta.88",
     "alchemy": "2.0.0-beta.88",
     "drizzle-orm": "1.0.0-rc.5-ab785fc",
-    "nanoid": "^5.1.5"
+    "nanoid": "5.1.16"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261022.1",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@libsql/client": "0.18.0",
-    "@types/node": "^24.12.4",
+    "@types/node": "24.19.5",
     "drizzle-kit": "1.0.0-rc.5-ab785fc",
-    "react": "^19.1.0",
-    "tsrs": "7.1.0-beta.tsrs7",
-    "typescript": "7.0.2"
+    "react": "19.3.1",
+    "tsrs": "7.1.0",
+    "typescript": "7.1.2"
   }
 }
