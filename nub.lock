@@ -93,8 +93,8 @@ importers:
         specifier: ^0.1.0
         version: 0.1.0(oxlint@1.98.0)
       tegami:
-        specifier: 1.6.0
-        version: 1.6.0
+        specifier: 1.7.0
+        version: 1.7.0
       tsrs:
         specifier: 7.1.0-beta.tsrs7
         version: 7.1.0-beta.tsrs7
@@ -4662,8 +4662,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tegami@1.6.0:
-    resolution: {integrity: sha512-1KhfxIbNeFTpxl66dbmc63NvnsZxoMuhHqCODRTpP7LADCEkR9GtR30M/DmZsdYBaMwJt43MCNKhc4gI24VtLw==}
+  tegami@1.7.0:
+    resolution: {integrity: sha512-bXLKB1TFGLa3rQzfMXFqToYcv24ky1qVjIwFdNKn6Aqqt3SBudJsezj9tZvqaXnXIursPjC1CRLBcT2o5bkHmA==}
 
   tiny-invariant@1.3.3:
     resolution: {integrity: sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==}
@@ -8354,7 +8354,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tegami@1.6.0:
+  tegami@1.7.0:
     dependencies:
       '@clack/prompts': 1.9.0
       '@rainbowatcher/toml-edit-js': 0.6.5
