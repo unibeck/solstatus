@@ -10,9 +10,6 @@ export function getErrorMessage(cause: unknown): string {
   return String(cause)
 }
 
-/**
- * Error thrown when the MonitorTrigger Durable Object is accessed before being initialized.
- */
 export class MonitorTriggerNotInitializedError extends Error {
   static readonly NAME = "MonitorTriggerNotInitializedError"
 
