@@ -1,4 +1,3 @@
-// Contract schemas for the SolStatus dashboard API and its typed client.
 import * as Schema from "effect/Schema"
 import { HttpApiSchema } from "effect/http-api"
 

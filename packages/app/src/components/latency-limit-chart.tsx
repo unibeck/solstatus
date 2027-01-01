@@ -24,26 +24,26 @@ interface LatencyDataPoint {
 
 const getColorForResponseTime = (responseTime: number): string => {
   if (responseTime < 100) {
-    return "#3498DB" // blue
+    return "#3498DB"
   }
 
   if (responseTime < 200) {
-    return "#2ECC71" // green
+    return "#2ECC71"
   }
 
   if (responseTime < 500) {
-    return "#F1C40F" // yellow
+    return "#F1C40F"
   }
 
   if (responseTime < 1000) {
-    return "#D35400" // orange
+    return "#D35400"
   }
 
   if (responseTime < 3000) {
-    return "#C0392B" // red
+    return "#C0392B"
   }
 
-  return "#8E44AD" // purple
+  return "#8E44AD"
 }
 
 export function LatencyLimitChart({

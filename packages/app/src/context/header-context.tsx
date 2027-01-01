@@ -90,7 +90,6 @@ export function useHeaderContext() {
   }
 }
 
-// Specialized hook for components that don't need refresh progress
 export function useHeaderContentOnly() {
   const context = useContext(HeaderContentContext)
 

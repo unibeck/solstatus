@@ -1,12 +1,6 @@
 import type { EndpointMonitorRow } from "@solstatus/common/db/schema"
 import type { InfraMetadata } from "@solstatus/common/utils/types"
 
-/**
- * Opsgenie API integration for creating alerts
- *
- * Documentation: https://docs.opsgenie.com/docs/alert-api
- */
-
 interface OpsgenieAlertPayload {
   message: string
   description?: string

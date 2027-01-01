@@ -57,13 +57,11 @@ export function useAutoRefresh({ onRefresh, enabled = true }: UseAutoRefreshOpti
       const elapsed = Date.now() - startTimeRef.current
       const progress = Math.min((elapsed / intervalMs) * 100, 100)
 
-      // Use requestAnimationFrame for smoother updates
       rafIdRef.current = requestAnimationFrame(() => {
         setRefreshProgress(progress)
       })
     }
 
-    // Update less frequently (4 times per second instead of 10)
     progressIntervalRef.current = setInterval(updateProgress, 250)
 
     intervalRef.current = setInterval(() => {

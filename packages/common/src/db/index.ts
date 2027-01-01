@@ -4,7 +4,6 @@ export function useDrizzle(D1: D1Database): DrizzleD1Database {
   return drizzle(D1)
 }
 
-//TODO: Add an error parameter to the function
 export const takeUniqueOrThrow = <T>(values: T[]): T => {
   if (values.length < 1) {
     throw new Error("No values found")

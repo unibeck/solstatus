@@ -90,9 +90,6 @@ const processUptimeData = (
         }
       }
 
-      // TODO: Calculate countNoData based on expected checksPerBucket - countTotalChecksInBucket
-      // For now, we'll just use the counts based on actual data.
-
       const totalHeight = count2xx + count3xx + count4xx + count5xx + countNoData
       const segments: ProcessedUptimeDataPoint["segments"] = []
 
@@ -243,7 +240,6 @@ const CustomUptimeTooltip: React.FC<CustomUptimeTooltipProps> = ({
     }
 
     const totalChecks = dataPoint.countTotalChecksInBucket
-    // TODO: Calculate 'No Data' based on expected checks if needed
 
     return (
       <div className="custom-tooltip border border-accent bg-background p-3 shadow-md">

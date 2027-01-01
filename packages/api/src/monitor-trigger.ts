@@ -21,9 +21,6 @@ export interface InitPayload {
   checkInterval: number
 }
 
-/**
- * Durable Object that triggers checks for Endpoint Monitors.
- */
 export class MonitorTrigger extends DurableObject<MonitorTriggerEnv> {
   #state = state<MonitorState>(this.ctx, "state", {
     monitorId: null,
@@ -109,7 +106,6 @@ export class MonitorTrigger extends DurableObject<MonitorTriggerEnv> {
     console.log(`Updating check interval for [${monitorId}] to [${checkInterval}]`)
 
     this.#state.checkInterval = checkInterval
-    // Reschedule alarm immediately with new interval
     await this.ctx.storage.setAlarm(Date.now() + checkInterval * 1000)
 
     console.log(`Updated check interval for [${monitorId}] to [${checkInterval}]`)
